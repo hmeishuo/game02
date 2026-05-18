@@ -1,21 +1,8 @@
-//
-//  ContentView.swift
-//  game02
-//
-//  Created by meishuo on 2026/5/18.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        RootGameView()
     }
 }
 
